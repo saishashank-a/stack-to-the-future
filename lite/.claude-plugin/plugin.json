@@ -1,0 +1,12 @@
+{
+  "name": "stack-to-the-future-lite",
+  "displayName": "Stack to the Future Lite",
+  "version": "0.1.0",
+  "description": "Maps a codebase into a plain-language anatomy atlas: business workflow diagrams (Mermaid) with the code as labels, a card per file and flags for unfinished work. Instructions only: no scripts, nothing installed.",
+  "author": { "name": "Sai Shashank Anchuri", "url": "https://github.com/saishashank-a" },
+  "homepage": "https://github.com/saishashank-a/stack-to-the-future/tree/main/lite",
+  "repository": "https://github.com/saishashank-a/stack-to-the-future",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/saishashank-a/stack-to-the-future/blob/main/lite/README.md#privacy",
+  "keywords": ["documentation", "architecture", "diagrams", "onboarding"]
+}
